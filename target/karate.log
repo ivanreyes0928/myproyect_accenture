@@ -1,0 +1,1549 @@
+08:56:34.062 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+08:56:34.074 [main] DEBUG com.intuit.karate.Suite - waiting for 3 features to complete
+08:56:35.971 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:35.971 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:35.971 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:35.971 [pool-2-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:35.971 [pool-2-thread-5] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:35.978 [pool-2-thread-3] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:35.978 [pool-2-thread-5] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:35.978 [pool-2-thread-1] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:35.978 [pool-2-thread-2] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:35.978 [pool-2-thread-4] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:36.455 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/1
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:36.455 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:36.455 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/1
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:36.455 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:36.455 [pool-2-thread-5] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:37.105 [pool-2-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 645
+1 < 404
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9de4bde24c55a8c8-BOG
+1 < rndr-id: 330db177-47a5-4299
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+08:56:37.126 [pool-2-thread-5] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:23
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 645, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23
+08:56:37.136 [pool-2-thread-5] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:37.137 [pool-2-thread-5] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:37.140 [pool-2-thread-5] INFO  com.intuit.karate - ------------->SEGUNDO LOG 
+08:56:37.143 [pool-2-thread-5] DEBUG com.intuit.karate - request:
+1 > GET https://jsonplaceholder.typicode.com/users
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+08:56:37.276 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 820
+1 < 200
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < rndr-id: f42a8205-1cbb-4770
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < CF-RAY: 9de4bde24fdc492b-BOG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":1,"idioma":"Espanol","descripcion":"Idioma hablado en España y Latinoamerica"}
+
+08:56:37.305 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+08:56:37.306 [pool-2-thread-2] INFO  com.intuit.karate - ------------->PRIMER LOG 
+08:56:37.308 [pool-2-thread-2] INFO  com.intuit.karate - ------------->SEGUNDO LOG 
+08:56:37.383 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > POST https://jsonplaceholder.typicode.com/users
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 160
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Test User","username":"testuser","email":"test@user.com","address":{"street":"Has No Name","suite":"Apt. 123","city":"Electri","zipcode":"54321-6789"}}
+
+08:56:37.434 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 978
+1 < 404
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9de4bde24a2c473f-BOG
+1 < rndr-id: 4889e00d-99da-4a6c
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+08:56:37.437 [pool-2-thread-3] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:14
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 978, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:14
+08:56:37.439 [pool-2-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 228
+1 < 200
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < Cache-Control: max-age=43200
+1 < etag: W/"160d-1eMSsxeJRfnVLRBmYJSbCiJZ1qQ"
+1 < expires: -1
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1761678399"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1761678399"
+1 < Server: cloudflare
+1 < vary: Origin, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1761678430
+1 < Age: 12065
+1 < Accept-Ranges: bytes
+1 < cf-cache-status: HIT
+1 < Server-Timing: cfCacheStatus;desc="HIT"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+1 < CF-RAY: 9de4bde5192be855-MIA
+1 < alt-svc: h3=":443"; ma=86400
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "username": "Antonette",
+    "email": "Shanna@melissa.tv",
+    "address": {
+      "street": "Victor Plains",
+      "suite": "Suite 879",
+      "city": "Wisokyburgh",
+      "zipcode": "90566-7771",
+      "geo": {
+        "lat": "-43.9509",
+        "lng": "-34.4618"
+      }
+    },
+    "phone": "010-692-6593 x09125",
+    "website": "anastasia.net",
+    "company": {
+      "name": "Deckow-Crist",
+      "catchPhrase": "Proactive didactic contingency",
+      "bs": "synergize scalable supply-chains"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "username": "Samantha",
+    "email": "Nathan@yesenia.net",
+    "address": {
+      "street": "Douglas Extension",
+      "suite": "Suite 847",
+      "city": "McKenziehaven",
+      "zipcode": "59590-4157",
+      "geo": {
+        "lat": "-68.6102",
+        "lng": "-47.0653"
+      }
+    },
+    "phone": "1-463-123-4447",
+    "website": "ramiro.info",
+    "company": {
+      "name": "Romaguera-Jacobson",
+      "catchPhrase": "Face to face bifurcated interface",
+      "bs": "e-enable strategic applications"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "username": "Karianne",
+    "email": "Julianne.OConner@kory.org",
+    "address": {
+      "street": "Hoeger Mall",
+      "suite": "Apt. 692",
+      "city": "South Elvis",
+      "zipcode": "53919-4257",
+      "geo": {
+        "lat": "29.4572",
+        "lng": "-164.2990"
+      }
+    },
+    "phone": "493-170-9623 x156",
+    "website": "kale.biz",
+    "company": {
+      "name": "Robel-Corkery",
+      "catchPhrase": "Multi-tiered zero tolerance productivity",
+      "bs": "transition cutting-edge web services"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "username": "Kamren",
+    "email": "Lucio_Hettinger@annie.ca",
+    "address": {
+      "street": "Skiles Walks",
+      "suite": "Suite 351",
+      "city": "Roscoeview",
+      "zipcode": "33263",
+      "geo": {
+        "lat": "-31.8129",
+        "lng": "62.5342"
+      }
+    },
+    "phone": "(254)954-1289",
+    "website": "demarco.info",
+    "company": {
+      "name": "Keebler LLC",
+      "catchPhrase": "User-centric fault-tolerant solution",
+      "bs": "revolutionize end-to-end systems"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Dennis Schulist",
+    "username": "Leopoldo_Corkery",
+    "email": "Karley_Dach@jasper.info",
+    "address": {
+      "street": "Norberto Crossing",
+      "suite": "Apt. 950",
+      "city": "South Christy",
+      "zipcode": "23505-1337",
+      "geo": {
+        "lat": "-71.4197",
+        "lng": "71.7478"
+      }
+    },
+    "phone": "1-477-935-8478 x6430",
+    "website": "ola.org",
+    "company": {
+      "name": "Considine-Lockman",
+      "catchPhrase": "Synchronised bottom-line interface",
+      "bs": "e-enable innovative applications"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Kurtis Weissnat",
+    "username": "Elwyn.Skiles",
+    "email": "Telly.Hoeger@billy.biz",
+    "address": {
+      "street": "Rex Trail",
+      "suite": "Suite 280",
+      "city": "Howemouth",
+      "zipcode": "58804-1099",
+      "geo": {
+        "lat": "24.8918",
+        "lng": "21.8984"
+      }
+    },
+    "phone": "210.067.6132",
+    "website": "elvis.io",
+    "company": {
+      "name": "Johns Group",
+      "catchPhrase": "Configurable multimedia task-force",
+      "bs": "generate enterprise e-tailers"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nicholas Runolfsdottir V",
+    "username": "Maxime_Nienow",
+    "email": "Sherwood@rosamond.me",
+    "address": {
+      "street": "Ellsworth Summit",
+      "suite": "Suite 729",
+      "city": "Aliyaview",
+      "zipcode": "45169",
+      "geo": {
+        "lat": "-14.3990",
+        "lng": "-120.7677"
+      }
+    },
+    "phone": "586.493.6943 x140",
+    "website": "jacynthe.com",
+    "company": {
+      "name": "Abernathy Group",
+      "catchPhrase": "Implemented secondary concept",
+      "bs": "e-enable extensible e-tailers"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Glenna Reichert",
+    "username": "Delphine",
+    "email": "Chaim_McDermott@dana.io",
+    "address": {
+      "street": "Dayna Park",
+      "suite": "Suite 449",
+      "city": "Bartholomebury",
+      "zipcode": "76495-3109",
+      "geo": {
+        "lat": "24.6463",
+        "lng": "-168.8889"
+      }
+    },
+    "phone": "(775)976-6794 x41206",
+    "website": "conrad.com",
+    "company": {
+      "name": "Yost and Sons",
+      "catchPhrase": "Switchable contextually-based project",
+      "bs": "aggregate real-time technologies"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Clementina DuBuque",
+    "username": "Moriah.Stanton",
+    "email": "Rey.Padberg@karina.biz",
+    "address": {
+      "street": "Kattie Turnpike",
+      "suite": "Suite 198",
+      "city": "Lebsackbury",
+      "zipcode": "31428-2261",
+      "geo": {
+        "lat": "-38.2386",
+        "lng": "57.2232"
+      }
+    },
+    "phone": "024-648-3804",
+    "website": "ambrose.net",
+    "company": {
+      "name": "Hoeger LLC",
+      "catchPhrase": "Centralized empowering task-force",
+      "bs": "target end-to-end models"
+    }
+  }
+]
+
+08:56:37.444 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 987
+1 < 404
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9de4bde2496f26ac-BOG
+1 < rndr-id: 1987a800-cabd-4319
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+08:56:37.447 [pool-2-thread-4] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:23
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 987, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23
+08:56:37.450 [pool-2-thread-5] DEBUG com.intuit.karate - request:
+2 > GET https://jsonplaceholder.typicode.com/users/1
+2 > Host: jsonplaceholder.typicode.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+08:56:37.478 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1021
+1 < 200
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < rndr-id: eb245c60-80b5-4d53
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < CF-RAY: 9de4bde24e15ccde-BOG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":1,"idioma":"Espanol","descripcion":"Idioma hablado en España y Latinoamerica"}
+
+08:56:37.625 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 242
+1 < 201
+1 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 216
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < access-control-expose-headers: Location
+1 < Cache-Control: no-cache
+1 < etag: W/"d8-pYV7+YuMGP2hxHPU9ARrf97ifDA"
+1 < expires: -1
+1 < location: https://jsonplaceholder.typicode.com/users/11
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=WyJzEV82jkAHE%2B%2FNeP0uIKdJtm%2BIaZznmL32iIH3rnU%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1773842197"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=WyJzEV82jkAHE%2B%2FNeP0uIKdJtm%2BIaZznmL32iIH3rnU%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1773842197"
+1 < Server: cloudflare
+1 < vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1773842234
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=7,cfOrigin;dur=24
+1 < CF-RAY: 9de4bde6885de55c-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{
+  "name": "Test User",
+  "username": "testuser",
+  "email": "test@user.com",
+  "address": {
+    "street": "Has No Name",
+    "suite": "Apt. 123",
+    "city": "Electri",
+    "zipcode": "54321-6789"
+  },
+  "id": 11
+}
+
+08:56:37.631 [pool-2-thread-2] INFO  com.intuit.karate - [print] created id is:  11 
+08:56:37.631 [pool-2-thread-2] INFO  com.intuit.karate - ------------->TERCER LOG 
+08:56:37.676 [pool-2-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 213
+2 < 200
+2 < Date: Wed, 18 Mar 2026 13:56:37 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < access-control-allow-credentials: true
+2 < Cache-Control: max-age=43200
+2 < etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+2 < expires: -1
+2 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+2 < pragma: no-cache
+2 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=XCOKwlULNBcbV9fzRHPDQteLXuPM7jeMy%2Bmj8Apbvi4%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1773813905"}],"max_age":3600}
+2 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=XCOKwlULNBcbV9fzRHPDQteLXuPM7jeMy%2Bmj8Apbvi4%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1773813905"
+2 < Server: cloudflare
+2 < vary: Origin, Accept-Encoding
+2 < via: 2.0 heroku-router
+2 < x-content-type-options: nosniff
+2 < x-powered-by: Express
+2 < x-ratelimit-limit: 1000
+2 < x-ratelimit-remaining: 957
+2 < x-ratelimit-reset: 1773813914
+2 < Age: 28291
+2 < Server-Timing: cfCacheStatus;desc="HIT"
+2 < Server-Timing: cfEdge;dur=9,cfOrigin;dur=0
+2 < cf-cache-status: HIT
+2 < CF-RAY: 9de4bde6ff17a542-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}
+
+08:56:38.452 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 3 (2 remaining) classpath:examples/idiomas/get.idiomas.feature
+08:56:38.586 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 3 (1 remaining) classpath:examples/idiomas/post-idiomas.feature
+08:56:38.664 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 3 (0 remaining) classpath:examples/users/users.feature
+17:26:23.071 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:26:23.078 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1774045583077
+17:26:23.086 [main] DEBUG com.intuit.karate.Suite - waiting for 3 features to complete
+17:26:24.801 [pool-1-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:24.801 [pool-1-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:24.801 [pool-1-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:24.801 [pool-1-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:24.801 [pool-1-thread-5] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:24.809 [pool-1-thread-3] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:24.809 [pool-1-thread-2] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:24.809 [pool-1-thread-4] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:24.809 [pool-1-thread-5] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:24.809 [pool-1-thread-1] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:25.209 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/1
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.209 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/1
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.209 [pool-1-thread-3] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.209 [pool-1-thread-5] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.209 [pool-1-thread-4] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1
+1 > Content-Type: application/json
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.800 [pool-1-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 586
+1 < 404
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df8237f1b18ffac-BOG
+1 < rndr-id: 23c9198d-3241-4cfa
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+17:26:25.800 [pool-1-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 586
+1 < 404
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df8237f1a0bbd01-BOG
+1 < rndr-id: 0b09e3b0-ba74-4eb3
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+17:26:25.834 [pool-1-thread-3] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:14
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 586, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:14
+17:26:25.834 [pool-1-thread-4] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:23
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 586, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23
+17:26:25.849 [pool-1-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:25.849 [pool-1-thread-3] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:25.850 [pool-1-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+17:26:25.851 [pool-1-thread-4] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:26:25.854 [pool-1-thread-3] INFO  com.intuit.karate - ------------->SEGUNDO LOG 
+17:26:25.854 [pool-1-thread-4] INFO  com.intuit.karate - ------------->SEGUNDO LOG 
+17:26:25.858 [pool-1-thread-3] DEBUG com.intuit.karate - request:
+1 > GET https://jsonplaceholder.typicode.com/users
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:26:25.911 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 700
+1 < 200
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < rndr-id: 2eae36c4-f215-414a
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < CF-RAY: 9df8237f1d42473f-BOG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":1,"idioma":"Espanol","descripcion":"Idioma hablado en España y Latinoamerica"}
+
+17:26:25.929 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 720
+1 < 200
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < rndr-id: 0e31f878-a69f-4443
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < CF-RAY: 9df8237f1e1a492b-BOG
+1 < alt-svc: h3=":443"; ma=86400
+{"id":1,"idioma":"Espanol","descripcion":"Idioma hablado en España y Latinoamerica"}
+
+17:26:25.979 [pool-1-thread-4] DEBUG com.intuit.karate - request:
+1 > POST https://jsonplaceholder.typicode.com/users
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 160
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Test User","username":"testuser","email":"test@user.com","address":{"street":"Has No Name","suite":"Apt. 123","city":"Electri","zipcode":"54321-6789"}}
+
+17:26:26.134 [pool-1-thread-5] DEBUG com.intuit.karate - response time in milliseconds: 923
+1 < 404
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/problem+json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df8237f1f523bf3-BOG
+1 < rndr-id: bdaaed1c-d7c3-4a3e
+1 < vary: Origin
+1 < vary: Access-Control-Request-Method
+1 < vary: Access-Control-Request-Headers
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+
+17:26:26.137 [pool-1-thread-5] ERROR com.intuit.karate - classpath:examples/idiomas/post-idiomas.feature:23
+Then status 201
+status code was: 404, expected: 201, response time in milliseconds: 923, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23
+17:26:26.159 [pool-1-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 233
+1 < 200
+1 < Date: Fri, 20 Mar 2026 22:26:28 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < Cache-Control: max-age=43200
+1 < etag: W/"160d-1eMSsxeJRfnVLRBmYJSbCiJZ1qQ"
+1 < expires: -1
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1761678399"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1761678399"
+1 < Server: cloudflare
+1 < vary: Origin, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1761678430
+1 < Age: 13823
+1 < Accept-Ranges: bytes
+1 < cf-cache-status: HIT
+1 < Server-Timing: cfCacheStatus;desc="HIT"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+1 < CF-RAY: 9df823820a123198-MIA
+1 < alt-svc: h3=":443"; ma=86400
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "username": "Antonette",
+    "email": "Shanna@melissa.tv",
+    "address": {
+      "street": "Victor Plains",
+      "suite": "Suite 879",
+      "city": "Wisokyburgh",
+      "zipcode": "90566-7771",
+      "geo": {
+        "lat": "-43.9509",
+        "lng": "-34.4618"
+      }
+    },
+    "phone": "010-692-6593 x09125",
+    "website": "anastasia.net",
+    "company": {
+      "name": "Deckow-Crist",
+      "catchPhrase": "Proactive didactic contingency",
+      "bs": "synergize scalable supply-chains"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "username": "Samantha",
+    "email": "Nathan@yesenia.net",
+    "address": {
+      "street": "Douglas Extension",
+      "suite": "Suite 847",
+      "city": "McKenziehaven",
+      "zipcode": "59590-4157",
+      "geo": {
+        "lat": "-68.6102",
+        "lng": "-47.0653"
+      }
+    },
+    "phone": "1-463-123-4447",
+    "website": "ramiro.info",
+    "company": {
+      "name": "Romaguera-Jacobson",
+      "catchPhrase": "Face to face bifurcated interface",
+      "bs": "e-enable strategic applications"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "username": "Karianne",
+    "email": "Julianne.OConner@kory.org",
+    "address": {
+      "street": "Hoeger Mall",
+      "suite": "Apt. 692",
+      "city": "South Elvis",
+      "zipcode": "53919-4257",
+      "geo": {
+        "lat": "29.4572",
+        "lng": "-164.2990"
+      }
+    },
+    "phone": "493-170-9623 x156",
+    "website": "kale.biz",
+    "company": {
+      "name": "Robel-Corkery",
+      "catchPhrase": "Multi-tiered zero tolerance productivity",
+      "bs": "transition cutting-edge web services"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "username": "Kamren",
+    "email": "Lucio_Hettinger@annie.ca",
+    "address": {
+      "street": "Skiles Walks",
+      "suite": "Suite 351",
+      "city": "Roscoeview",
+      "zipcode": "33263",
+      "geo": {
+        "lat": "-31.8129",
+        "lng": "62.5342"
+      }
+    },
+    "phone": "(254)954-1289",
+    "website": "demarco.info",
+    "company": {
+      "name": "Keebler LLC",
+      "catchPhrase": "User-centric fault-tolerant solution",
+      "bs": "revolutionize end-to-end systems"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Dennis Schulist",
+    "username": "Leopoldo_Corkery",
+    "email": "Karley_Dach@jasper.info",
+    "address": {
+      "street": "Norberto Crossing",
+      "suite": "Apt. 950",
+      "city": "South Christy",
+      "zipcode": "23505-1337",
+      "geo": {
+        "lat": "-71.4197",
+        "lng": "71.7478"
+      }
+    },
+    "phone": "1-477-935-8478 x6430",
+    "website": "ola.org",
+    "company": {
+      "name": "Considine-Lockman",
+      "catchPhrase": "Synchronised bottom-line interface",
+      "bs": "e-enable innovative applications"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Kurtis Weissnat",
+    "username": "Elwyn.Skiles",
+    "email": "Telly.Hoeger@billy.biz",
+    "address": {
+      "street": "Rex Trail",
+      "suite": "Suite 280",
+      "city": "Howemouth",
+      "zipcode": "58804-1099",
+      "geo": {
+        "lat": "24.8918",
+        "lng": "21.8984"
+      }
+    },
+    "phone": "210.067.6132",
+    "website": "elvis.io",
+    "company": {
+      "name": "Johns Group",
+      "catchPhrase": "Configurable multimedia task-force",
+      "bs": "generate enterprise e-tailers"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nicholas Runolfsdottir V",
+    "username": "Maxime_Nienow",
+    "email": "Sherwood@rosamond.me",
+    "address": {
+      "street": "Ellsworth Summit",
+      "suite": "Suite 729",
+      "city": "Aliyaview",
+      "zipcode": "45169",
+      "geo": {
+        "lat": "-14.3990",
+        "lng": "-120.7677"
+      }
+    },
+    "phone": "586.493.6943 x140",
+    "website": "jacynthe.com",
+    "company": {
+      "name": "Abernathy Group",
+      "catchPhrase": "Implemented secondary concept",
+      "bs": "e-enable extensible e-tailers"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Glenna Reichert",
+    "username": "Delphine",
+    "email": "Chaim_McDermott@dana.io",
+    "address": {
+      "street": "Dayna Park",
+      "suite": "Suite 449",
+      "city": "Bartholomebury",
+      "zipcode": "76495-3109",
+      "geo": {
+        "lat": "24.6463",
+        "lng": "-168.8889"
+      }
+    },
+    "phone": "(775)976-6794 x41206",
+    "website": "conrad.com",
+    "company": {
+      "name": "Yost and Sons",
+      "catchPhrase": "Switchable contextually-based project",
+      "bs": "aggregate real-time technologies"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Clementina DuBuque",
+    "username": "Moriah.Stanton",
+    "email": "Rey.Padberg@karina.biz",
+    "address": {
+      "street": "Kattie Turnpike",
+      "suite": "Suite 198",
+      "city": "Lebsackbury",
+      "zipcode": "31428-2261",
+      "geo": {
+        "lat": "-38.2386",
+        "lng": "57.2232"
+      }
+    },
+    "phone": "024-648-3804",
+    "website": "ambrose.net",
+    "company": {
+      "name": "Hoeger LLC",
+      "catchPhrase": "Centralized empowering task-force",
+      "bs": "target end-to-end models"
+    }
+  }
+]
+
+17:26:26.171 [pool-1-thread-3] DEBUG com.intuit.karate - request:
+2 > GET https://jsonplaceholder.typicode.com/users/1
+2 > Host: jsonplaceholder.typicode.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:26:26.298 [pool-1-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 317
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:26:29 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 216
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < access-control-expose-headers: Location
+1 < Cache-Control: no-cache
+1 < etag: W/"d8-pYV7+YuMGP2hxHPU9ARrf97ifDA"
+1 < expires: -1
+1 < location: https://jsonplaceholder.typicode.com/users/11
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2FzKB6e60eE7DoQJJ1WNGfGjA7efRO3mlXnksUbeLWe8%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774045589"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=%2FzKB6e60eE7DoQJJ1WNGfGjA7efRO3mlXnksUbeLWe8%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774045589"
+1 < Server: cloudflare
+1 < vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1774045635
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=71
+1 < CF-RAY: 9df82382eb8c74a2-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{
+  "name": "Test User",
+  "username": "testuser",
+  "email": "test@user.com",
+  "address": {
+    "street": "Has No Name",
+    "suite": "Apt. 123",
+    "city": "Electri",
+    "zipcode": "54321-6789"
+  },
+  "id": 11
+}
+
+17:26:26.303 [pool-1-thread-4] INFO  com.intuit.karate - [print] created id is:  11 
+17:26:26.305 [pool-1-thread-4] INFO  com.intuit.karate - ------------->TERCER LOG 
+17:26:26.396 [pool-1-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 224
+2 < 200
+2 < Date: Fri, 20 Mar 2026 22:26:29 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < access-control-allow-credentials: true
+2 < Cache-Control: max-age=43200
+2 < etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+2 < expires: -1
+2 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+2 < pragma: no-cache
+2 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=U6RIVLv5LgiVb1Y%2FohM2G30woyiDXJMyhb0dSyeXqu8%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1773988384"}],"max_age":3600}
+2 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=U6RIVLv5LgiVb1Y%2FohM2G30woyiDXJMyhb0dSyeXqu8%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1773988384"
+2 < Server: cloudflare
+2 < vary: Origin, Accept-Encoding
+2 < via: 2.0 heroku-router
+2 < x-content-type-options: nosniff
+2 < x-powered-by: Express
+2 < x-ratelimit-limit: 1000
+2 < x-ratelimit-remaining: 972
+2 < x-ratelimit-reset: 1773988395
+2 < Age: 28154
+2 < Server-Timing: cfCacheStatus;desc="HIT"
+2 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=0
+2 < cf-cache-status: HIT
+2 < CF-RAY: 9df82383ef1ce855-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}
+
+17:26:26.831 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 3 (2 remaining) classpath:examples/idiomas/get-idiomas.feature
+17:26:26.930 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 2 of 3 (1 remaining) classpath:examples/idiomas/post-idiomas.feature
+17:26:27.007 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 3 (0 remaining) classpath:examples/users/users.feature
+17:44:47.985 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:44:49.173 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:44:49.177 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:44:49.262 [main] ERROR com.intuit.karate - classpath:examples/idiomas/put-idiomas.feature:11
+* def response = karate.callSingle({ method: 'post', url: '/idiomas', request: idiomaBody })
+js failed:
+>>>>
+01: karate.callSingle({ method: 'post', url: '/idiomas', request: idiomaBody })
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (callSingle) on com.intuit.karate.core.ScenarioBridge failed due to: no applicable overload found (overloads: [Method[public java.lang.Object com.intuit.karate.core.ScenarioBridge.callSingle(java.lang.String,org.graalvm.polyglot.Value) throws java.lang.Exception], Method[public java.lang.Object com.intuit.karate.core.ScenarioBridge.callSingle(java.lang.String) throws java.lang.Exception]], arguments: [com.oracle.truffle.js.runtime.objects.JSOrdinaryObject$DefaultLayout@4a3bd45b (DefaultLayout)])
+- <js>.:program(Unnamed:1)
+
+classpath:examples/idiomas/put-idiomas.feature:11
+17:44:49.288 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:44:49.288 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:44:49.295 [main] ERROR com.intuit.karate - classpath:examples/idiomas/put-idiomas.feature:11
+* def response = karate.callSingle({ method: 'post', url: '/idiomas', request: idiomaBody })
+js failed:
+>>>>
+01: karate.callSingle({ method: 'post', url: '/idiomas', request: idiomaBody })
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (callSingle) on com.intuit.karate.core.ScenarioBridge failed due to: no applicable overload found (overloads: [Method[public java.lang.Object com.intuit.karate.core.ScenarioBridge.callSingle(java.lang.String,org.graalvm.polyglot.Value) throws java.lang.Exception], Method[public java.lang.Object com.intuit.karate.core.ScenarioBridge.callSingle(java.lang.String) throws java.lang.Exception]], arguments: [com.oracle.truffle.js.runtime.objects.JSOrdinaryObject$DefaultLayout@77fa9381 (DefaultLayout)])
+- <js>.:program(Unnamed:1)
+
+classpath:examples/idiomas/put-idiomas.feature:11
+17:51:27.423 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:51:28.663 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:51:28.668 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:51:29.001 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 62
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Italiano","descripcion":"Idioma hablado en Italia"}
+
+17:51:30.002 [main] DEBUG com.intuit.karate - response time in milliseconds: 995
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:51:32 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df848356ab9713a-BOG
+1 < rndr-id: de0987b7-5621-44ef
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":6,"idioma":"Italiano","descripcion":"Idioma hablado en Italia"}
+
+17:51:30.047 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/6
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 56
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+{"idioma":"Italiano","descripcion":"Idioma actualizado"}
+
+17:51:30.464 [main] DEBUG com.intuit.karate - response time in milliseconds: 415
+2 < 200
+2 < Date: Fri, 20 Mar 2026 22:51:33 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: 8c72249a-3487-4b5d
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9df8483a5a46e70e-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":6,"idioma":"Italiano","descripcion":"Idioma actualizado"}
+
+17:51:30.486 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:51:30.487 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:51:30.506 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 62
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Italiano","descripcion":"Idioma hablado en Italia"}
+
+17:51:30.805 [main] DEBUG com.intuit.karate - response time in milliseconds: 298
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:51:33 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df8483d2e43e70e-BOG
+1 < rndr-id: ba93c10c-17ff-400c
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":7,"idioma":"Italiano","descripcion":"Idioma hablado en Italia"}
+
+17:51:30.812 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/7
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 67
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+{"idioma":"Italiano Modificado","descripcion":"Idioma actualizado"}
+
+17:51:31.154 [main] DEBUG com.intuit.karate - response time in milliseconds: 341
+2 < 200
+2 < Date: Fri, 20 Mar 2026 22:51:33 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: 3077e1b0-5cc8-4d4d
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9df8483f38e46c18-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":7,"idioma":"Italiano Modificado","descripcion":"Idioma actualizado"}
+
+17:54:08.480 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:54:09.615 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:54:09.619 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:54:09.945 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 78
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Alemán","descripcion":"Idioma hablado principalmente en Alemania"}
+
+17:54:10.535 [main] DEBUG com.intuit.karate - response time in milliseconds: 582
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:54:13 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df84c233a02b226-BOG
+1 < rndr-id: 8f8fff8a-42f8-4e71
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":8,"idioma":"Alemán","descripcion":"Idioma hablado principalmente en Alemania"}
+
+17:54:10.616 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:54:10.617 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:54:10.628 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 62
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Japonés","descripcion":"Idioma hablado en Japón"}
+
+17:54:10.982 [main] DEBUG com.intuit.karate - response time in milliseconds: 352
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:54:13 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df84c25ff285090-BOG
+1 < rndr-id: 07cd4620-1fbd-4606
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":9,"idioma":"Japonés","descripcion":"Idioma hablado en Japón"}
+
+17:54:10.998 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:54:10.998 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:54:11.003 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 57
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Ruso","descripcion":"Idioma hablado en Rusia"}
+
+17:54:11.318 [main] DEBUG com.intuit.karate - response time in milliseconds: 313
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:54:14 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df84c286f9ef516-BOG
+1 < rndr-id: 387db894-4998-4ee4
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":10,"idioma":"Ruso","descripcion":"Idioma hablado en Rusia"}
+
+17:54:49.256 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:54:50.475 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:54:50.481 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:54:50.813 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 75
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+17:54:51.358 [main] DEBUG com.intuit.karate - response time in milliseconds: 541
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:54:54 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df84d227992a8c8-BOG
+1 < rndr-id: 8b826817-ee04-4f3c
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":11,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+17:54:51.388 [main] DEBUG com.intuit.karate - request:
+2 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/11
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:54:51.736 [main] DEBUG com.intuit.karate - response time in milliseconds: 346
+2 < 200
+2 < Date: Fri, 20 Mar 2026 22:54:54 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: cf9b5ad7-0b1d-458a
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9df84d24ad1c7ab1-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":11,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+17:54:51.753 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:54:51.754 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+17:54:51.757 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 75
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+17:54:52.086 [main] DEBUG com.intuit.karate - response time in milliseconds: 328
+1 < 201
+1 < Date: Fri, 20 Mar 2026 22:54:54 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df84d26fcd3e8dd-BOG
+1 < rndr-id: 5bebc707-4810-43a1
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":12,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+17:54:52.092 [main] DEBUG com.intuit.karate - request:
+2 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/12
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:54:52.406 [main] DEBUG com.intuit.karate - response time in milliseconds: 313
+2 < 200
+2 < Date: Fri, 20 Mar 2026 22:54:55 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: ffaddf2f-b8d8-4d2b
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9df84d290aac8e09-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":12,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+18:00:24.894 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+18:00:25.837 [main] INFO  com.intuit.karate - karate.env system property was: null 
+18:00:25.840 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+18:00:26.102 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 59
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Sueco","descripcion":"Idioma hablado en Suecia"}
+
+18:00:26.610 [main] DEBUG com.intuit.karate - response time in milliseconds: 506
+1 < 201
+1 < Date: Fri, 20 Mar 2026 23:00:29 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9df855519d6eb6ac-BOG
+1 < rndr-id: 0c11a978-0255-43cd
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":13,"idioma":"Sueco","descripcion":"Idioma hablado en Suecia"}
+
+18:00:26.631 [main] DEBUG com.intuit.karate - request:
+2 > DELETE https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/13
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+18:00:26.998 [main] DEBUG com.intuit.karate - response time in milliseconds: 366
+2 < 204
+2 < Date: Fri, 20 Mar 2026 23:00:29 GMT
+2 < Connection: keep-alive
+2 < CF-RAY: 9df85553e88a0f0f-BOG
+2 < rndr-id: 59300d4b-ea8b-4dc0
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < alt-svc: h3=":443"; ma=86400
+
+
+11:46:10.399 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:46:11.839 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:46:11.843 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+11:46:12.318 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 75
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+11:46:13.819 [main] DEBUG com.intuit.karate - response time in milliseconds: 1491
+1 < 201
+1 < Date: Fri, 27 Mar 2026 16:46:14 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9e2fdeb51ba19876-BOG
+1 < rndr-id: 378b6eee-96dc-4e86
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":62,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+11:46:13.855 [main] DEBUG com.intuit.karate - request:
+2 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/62
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+11:46:14.231 [main] DEBUG com.intuit.karate - response time in milliseconds: 374
+2 < 200
+2 < Date: Fri, 27 Mar 2026 16:46:14 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: c9e08497-584e-42d7
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9e2fdebcea373332-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":62,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+11:46:14.254 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:46:14.255 [main] INFO  com.intuit.karate - ------------->PRIMER LOG 
+11:46:14.261 [main] DEBUG com.intuit.karate - request:
+1 > POST https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 75
+1 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+11:46:14.597 [main] DEBUG com.intuit.karate - response time in milliseconds: 334
+1 < 201
+1 < Date: Fri, 27 Mar 2026 16:46:15 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < CF-RAY: 9e2fdebf6cff492b-BOG
+1 < rndr-id: bc3a4071-4120-4214
+1 < vary: Accept-Encoding
+1 < x-render-origin-server: Render
+1 < cf-cache-status: DYNAMIC
+1 < Server: cloudflare
+1 < alt-svc: h3=":443"; ma=86400
+{"id":63,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+
+11:46:14.604 [main] DEBUG com.intuit.karate - request:
+2 > GET https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1/idiomas/63
+2 > Host: labqa-api-rest-crud-basic-tqa.onrender.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+11:46:14.960 [main] DEBUG com.intuit.karate - response time in milliseconds: 355
+2 < 200
+2 < Date: Fri, 27 Mar 2026 16:46:15 GMT
+2 < Content-Type: application/json
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < rndr-id: da197b83-18ce-4c13
+2 < vary: Accept-Encoding
+2 < x-render-origin-server: Render
+2 < cf-cache-status: DYNAMIC
+2 < Server: cloudflare
+2 < CF-RAY: 9e2fdec19fa8e564-BOG
+2 < alt-svc: h3=":443"; ma=86400
+{"id":63,"idioma":"Portugués","descripcion":"Idioma hablado en Brasil y Portugal"}
+

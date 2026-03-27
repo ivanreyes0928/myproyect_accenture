@@ -1,0 +1,25 @@
+-------------------------------------------------------------------------------
+Test set: examples.ExamplesTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.182 s <<< FAILURE! - in examples.ExamplesTest
+examples.ExamplesTest.testParallel  Time elapsed: 6.138 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+status code was: 404, expected: 201, response time in milliseconds: 978, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:14
+status code was: 404, expected: 201, response time in milliseconds: 987, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23
+status code was: 404, expected: 201, response time in milliseconds: 645, url: https://labqa-api-rest-crud-basic-tqa.onrender.com/api/v1, response: 
+{"type":"about:blank","title":"Not Found","status":404,"detail":"No static resource api/v1.","instance":"/api/v1"}
+classpath:examples/idiomas/post-idiomas.feature:23 ==> expected: <0> but was: <3>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at examples.ExamplesTest.testParallel(ExamplesTest.java:15)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
